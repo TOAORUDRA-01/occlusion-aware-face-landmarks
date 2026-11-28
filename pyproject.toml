@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "occlusion-aware-face-landmarks"
+version = "0.1.0"
+description = "Research-only 478-point 2D facial landmark estimation and uncertainty"
+requires-python = ">=3.11,<3.13"
+dependencies = ["numpy>=1.26,<3", "Pillow>=10.4,<13", "torch>=2.6,<3", "scikit-learn>=1.5,<2", "threadpoolctl>=3.5,<4", "huggingface-hub>=0.26,<2"]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10"]
+demo = ["streamlit>=1.40,<2", "matplotlib>=3.9,<4"]
+
+[tool.setuptools.packages.find]
+include = ["face_lab*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
