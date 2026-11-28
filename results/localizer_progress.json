@@ -1,0 +1,92 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 0.06661573542212998,
+    "selection_roi_error": 0.01869135051099367
+  },
+  {
+    "epoch": 2,
+    "train_loss": 0.04544571635347826,
+    "selection_roi_error": 0.015065709962834453
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.03320678106198708,
+    "selection_roi_error": 0.013321302186827673
+  },
+  {
+    "epoch": 4,
+    "train_loss": 0.02952343856708871,
+    "selection_roi_error": 0.013943884424258804
+  },
+  {
+    "epoch": 5,
+    "train_loss": 0.024997560307383537,
+    "selection_roi_error": 0.011095427897173998
+  },
+  {
+    "epoch": 6,
+    "train_loss": 0.023224310690744057,
+    "selection_roi_error": 0.009036665739015091
+  },
+  {
+    "epoch": 7,
+    "train_loss": 0.023310246204750404,
+    "selection_roi_error": 0.009323990346084153
+  },
+  {
+    "epoch": 8,
+    "train_loss": 0.021038846750916156,
+    "selection_roi_error": 0.007515814269048183
+  },
+  {
+    "epoch": 9,
+    "train_loss": 0.019170331820431683,
+    "selection_roi_error": 0.008014317120013888
+  },
+  {
+    "epoch": 10,
+    "train_loss": 0.017975211919595797,
+    "selection_roi_error": 0.009709025132144953
+  },
+  {
+    "epoch": 11,
+    "train_loss": 0.018146973327492124,
+    "selection_roi_error": 0.007780549381751307
+  },
+  {
+    "epoch": 12,
+    "train_loss": 0.015831820908244008,
+    "selection_roi_error": 0.006433511534597465
+  },
+  {
+    "epoch": 13,
+    "train_loss": 0.018031714018434286,
+    "selection_roi_error": 0.008856699271344168
+  },
+  {
+    "epoch": 14,
+    "train_loss": 0.014371709277232489,
+    "selection_roi_error": 0.006886160271892021
+  },
+  {
+    "epoch": 15,
+    "train_loss": 0.016342469439324405,
+    "selection_roi_error": 0.00735669273904763
+  },
+  {
+    "epoch": 16,
+    "train_loss": 0.014105328393203241,
+    "selection_roi_error": 0.0067760431435132445
+  },
+  {
+    "epoch": 17,
+    "train_loss": 0.014151438993091384,
+    "selection_roi_error": 0.007347634349148287
+  },
+  {
+    "epoch": 18,
+    "train_loss": 0.012823633935854391,
+    "selection_roi_error": 0.00698579621208875
+  }
+]

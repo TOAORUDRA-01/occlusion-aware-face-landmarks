@@ -1,0 +1,10 @@
+{
+  "python": "3.12.13 (main, Mar  4 2026, 09:23:07) [GCC 11.4.0]",
+  "torch": "2.11.0+cpu",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.35",
+  "source_sha256": {
+    "rotation_geometry.py": "a5b8e29123a7934599804d977c09ce0c5c6a76a0f6685e93b481b8c7e78eafb6",
+    "rotation_detector.py": "6382f3fdf6aa9647a1550b3c42dcab5725bf1ea594b3d261417aaf4ca8ddaaf1",
+    "train_rotation_detector.py": "c6ac7afeddec82185db5271ee59a00069005af48ba760feab03c8b0260649d54"
+  }
+}

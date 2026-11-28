@@ -1,0 +1,15 @@
+{
+  "fresh_process_image_only": true,
+  "no_reference_inputs": true,
+  "coordinate_max_difference_pixels": 2.288818359375e-05,
+  "mean_shape": [
+    478,
+    2
+  ],
+  "covariance_shape": [
+    478,
+    2,
+    2
+  ],
+  "stdout": "Saved image-only 478-point 2D estimates, covariance and bounds.\n"
+}

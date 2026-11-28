@@ -1,0 +1,18 @@
+{
+  "rotation_detector.pt": {
+    "bytes": 3125472,
+    "sha256": "40e1e7603f9f384aea457fddcdea45c305b55e43395a75c5f60d9d3d0f22776c"
+  },
+  "detector2d.pt": {
+    "bytes": 2621621,
+    "sha256": "0e78a0dc8d42e728a92b3b72d9ceefc1b2163883ccce22904ac852e0c1fbe63d"
+  },
+  "completion2d.pt": {
+    "bytes": 131239,
+    "sha256": "7ea1d9321f2cb5fd654017d84a0abd16156f773782e0522a035f27b14919c6c2"
+  },
+  "pipeline2d.pt": {
+    "bytes": 2750389,
+    "sha256": "8ad4d4f832eb28080a0485c1c17c96fb05f85d34812c60fa23eedff1c9a88dd9"
+  }
+}
